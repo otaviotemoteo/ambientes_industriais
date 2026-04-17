@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# C# / Visual Studio
+assinante-csharp/packages/
+assinante-csharp/Mqtt/bin/
+assinante-csharp/Mqtt/obj/
+*.suo
+*.user
+*.vs/
