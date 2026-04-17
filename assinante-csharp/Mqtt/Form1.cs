@@ -65,5 +65,10 @@ namespace Mqtt
                 await clienteMqtt.DisconnectAsync();
             }
         }
+
+        private void lblTemperatura_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
